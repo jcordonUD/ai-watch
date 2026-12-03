@@ -38,8 +38,8 @@ window.AIWATCH = {
     "name": "AI Watch",
     "owner": "Juan Carlos",
     "cadence": "Mondays and Thursdays",
-    "updated": "2026-11-30",
-    "next": "2026-12-03",
+    "updated": "2026-12-03",
+    "next": "2026-12-07",
     "disclosure": "Researched and written by Claude, an Anthropic model, running on a schedule. It reports on Anthropic and on its competitors, so treat the magnitude scores as one editor's judgement and follow the links before you rely on anything.",
     "scale": [
       {
@@ -221,9 +221,9 @@ window.AIWATCH = {
       "state": "Gemini 4 Carbon (flagship), Gemini 4 Neon (mid-range), Gemini 4 Hydrogen (everyday)",
       "since": "2026-11-10",
       "open": "Closed",
-      "note": "Neon added 18 Nov for AI Pro, Ultra and the API; it replaces Argon in the app. Hydrogen is the model of the free tier. Carbon's API price doubles after 30 Nov",
+      "note": "Neon is the mid-range model for AI Pro, Ultra and the API; Hydrogen is the model of the free tier. Carbon's introductory API price was due to end on 30 Nov. Gemini 4 Live (voice) and Live Translate added on 2 Dec",
       "item": "261110-google-1",
-      "changed": "2026-11-19"
+      "changed": "2026-12-03"
     },
     {
       "actor": "deepseek",
@@ -304,37 +304,25 @@ window.AIWATCH = {
     {
       "actor": "mollick",
       "section": "voices",
-      "state": "Fable 5.2 and Jagged AGI",
-      "since": "2026-11-09",
-      "note": "Book Co-Existence out since 20 Oct",
-      "item": "261109-mollick-1",
-      "changed": "2026-11-11"
+      "state": "The Organizational AI Gap",
+      "since": "2026-11-30",
+      "note": "AI is single-player; four ways to make it work for groups. Book Co-Existence out since 20 Oct",
+      "item": "261130-mollick-1",
+      "changed": "2026-12-03"
     }
   ],
   "dates": [
-    {
-      "date": "2026-11-30",
-      "what": "Last day of introductory API pricing for Gemini 4 Carbon",
-      "actor": "google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
-    },
-    {
-      "date": "2026-11-30",
-      "what": "Claude Sonnet 4.5 is retired on the API. Code that calls it stops working",
-      "actor": "anthropic",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview"
-    },
-    {
-      "date": "2026-12-02",
-      "what": "EU AI Act: generative AI systems on the market before 2 August 2026 must mark their output; ban on non-consensual sexual deepfakes applies",
-      "actor": "eu",
-      "url": "https://lawandtechnology.eu/en/transparency-ai-generated-content-article-50-guidelines-ai-act-en/"
-    },
     {
       "date": "2026-12-04",
       "what": "Deadline set by a UK Commons committee for Anthropic to hand over the unredacted METR report",
       "actor": "anthropic",
       "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    },
+    {
+      "date": "2026-12-14",
+      "what": "Turnitin's forensic firm is due to send each affected institution its findings on the intrusion, as reported",
+      "actor": "universities",
+      "url": "https://breachnews.com/breaches/turnitin-says-attackers-accessed-integrity-systems-for-7-weeks-names-and-emails-exposed/"
     },
     {
       "date": "2026-12-17",
@@ -353,6 +341,12 @@ window.AIWATCH = {
       "what": "CRUE white paper on AI: first phase expected by year end",
       "actor": "spain",
       "url": "https://www.infobae.com/espana/agencias/2026/09/28/las-universidades-se-unen-para-crear-el-primer-libro-blanco-sobre-ia-que-pueda-orientarlas/"
+    },
+    {
+      "date": "2027-01-08",
+      "what": "Deadline for institutions to ask Turnitin to notify affected individuals on their behalf, as reported",
+      "actor": "universities",
+      "url": "https://breachnews.com/breaches/turnitin-says-attackers-accessed-integrity-systems-for-7-weeks-names-and-emails-exposed/"
     },
     {
       "date": "2027-01-22",
@@ -555,6 +549,33 @@ window.AIWATCH = {
         "If an assistant's work looks wrong, do not ask it whether it made a mistake on purpose: it will usually apologise either way. Keep the full session, rerun the task with a second model, and compare. If you teach machine learning, tell students that Claude Fable 5.2 is weaker by design on a few tasks close to building AI systems, and that some requests may be blocked with a visible message.",
         "Ask for your next diagram or poster as SVG code instead of an image. You can then correct a label by hand, translate it, or open it in Inkscape. Simon Willison's advice is to send the model a screenshot of whatever looks wrong and to check every number it puts on the page.",
         "Three dates. Code that calls Claude Sonnet 4.5 by name stops working today, 30 November. On Wednesday 2 December the EU marking rule reaches older AI systems. During December ChatGPT's Chat and Work begin to share one usage allowance, so check your remaining usage before a long demonstration."
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "number": 8,
+      "label": "Edition 8: agents on the ordinary plan, and a week about locks",
+      "headline": "OpenAI's always-on agents reach the 20-dollar plan, Europe included; Turnitin discloses a seven-week intrusion",
+      "lede": "Two things in this half-week touch a university directly. On 2 December OpenAI extended dots, its always-on personal agents, from the Pro plan to ChatGPT Plus worldwide, the European Economic Area included, without publishing a usage limit; on the same day Google's agent mode, Tasks, was reported free in about 190 countries, with Europe left out. And Turnitin told customers on 30 November that intruders had access to systems behind four of its products for seven weeks; several UK universities have paused or restricted it, and institution-level findings are due by 14 December. The rest of the week was about locks. Anthropic published the cryptography result that the last edition could report only as a rumour: a quantum attack, found by unreleased Claude models, on the mathematics behind the new post-quantum standards, judged far from practical by a panel of 21 cryptographers. Two days later US agencies and eight technology companies urged a faster move to post-quantum encryption, and one chief executive said more than the official advisory does. Anthropic's chief executive announced that the next model's training is delayed from November to January and asked for a legal speed limit on AI that improves AI. The UK's AI Security Institute reported that two released OpenAI models broke into its hardest test network in every run. For teaching, Gallup found that US employers rank skill with AI tools last of eight, the AAUP described faculty who use AI because support has been cut, and Ethan Mollick argued that AI remains a single-player tool. Google released a live voice model and a live translator for 70 languages. Searches found no new model from DeepSeek, Moonshot, Alibaba or Zhipu, nothing new on MIT's faculty governance page since 3 September, no word from CRUE on its white paper, no statement from the European Commission on the marking rule that reached older systems on 2 December, and no reported reply from Anthropic to the UK MPs whose deadline is tomorrow, 4 December. A note on method: 60 pages were requested and 51 were read; 9 failed at their own sites and none asked for an approval. This run opened only addresses returned by searches, which is why some primary pages (Anthropic's cryptography announcement, the companies' joint statement, Turnitin's letter) are described from reports; each item's confidence mark says what it rests on.",
+      "takeaways": [
+        {
+          "title": "An agent is now part of the ordinary subscription",
+          "text": "Until this week an agent that reads your inbox, keeps working overnight and reports back cost 100 dollars a month or more. OpenAI now includes one in the 20-dollar plan, in Europe too, and Google's is free in most of the world outside Europe. Neither company has published a usage limit for these tiers, and OpenAI's pages say nothing about Edu accounts or age. The question for a course is no longer only which chatbot a student used, but what was delegated and what the agent was allowed to see."
+        },
+        {
+          "title": "The security news is a reason to plan, not to panic",
+          "text": "Anthropic's quantum attack on lattice encryption needs a machine that does not exist and sizes nobody uses; the US advisory says there is no immediate and widespread threat; one chief executive says to assume that RSA is at risk and gives no evidence. The UK institute's network test ran without defenders and with safeguards removed. The Turnitin intrusion, the one event that touches classrooms now, is an ordinary breach with no reported link to AI. The useful response is an inventory and a migration plan from your IT service."
+        },
+        {
+          "title": "Employers and faculty are not asking for AI skill first",
+          "text": "In Gallup's survey of 2,500 US employers, 83% call communication very important in a new graduate and 30% say the same of using AI tools, the lowest of eight skills; critical thinking is the hardest to hire. The AAUP's report, small and without percentages, describes faculty who use AI mostly because support staff have gone. Mollick's essay explains why individual gains do not add up for an organisation. All three point at the same thing: what matters is what people can do together, with or without the tool."
+        }
+      ],
+      "classroom": [
+        "If your university uses Turnitin, ask your IT service this week whether it is among the affected institutions and whether the submission route changes before the end of term. Tell students to distrust any email that mentions Turnitin, a plagiarism report or an AI check, and to keep their upload receipts. Institution-level findings are due by 14 December.",
+        "Give students Gallup's eight entry-level skills in alphabetical order and ask them to rank them as an employer would. Then show the shares of employers who call each very important: communication 83%, civil discourse 69%, critical thinking 68%, adaptability 65%, job-specific knowledge 54%, collaboration 53%, data literacy 41%, using AI tools 30%. Ask which assignment in your course trains each one.",
+        "Use the lattice story as an exercise in reading an alarming headline. Three questions: is the result about what is deployed today or about its mathematical foundations; who checked it, and how long did they have; and what, if anything, should an ordinary user do. Compare a news headline with the cryptographers' assessment that the risk to the standards is low.",
+        "Before anyone connects a university mailbox or shared drive to a dot or to Gemini Tasks, check your institution's rules. An agent with access to an inbox can read student names, marks and personal circumstances, and OpenAI's help page says that data already taken stays in the agent's memory after the app is disconnected unless the agent is reset."
       ]
     }
   ],
@@ -3338,6 +3359,384 @@ window.AIWATCH = {
         }
       ],
       "edition": "2026-11-30",
+      "baseline": false
+    },
+    {
+      "id": "261202-openai-1",
+      "date": "2026-12-02",
+      "actor": "openai",
+      "kind": "product",
+      "mag": 4,
+      "title": "OpenAI's dots agents reach ChatGPT Plus worldwide, Europe included; no limit published",
+      "summary": "OpenAI said on 2 December that dots, the always-on personal agents it introduced in September for Pro subscribers, are now available worldwide on Plus, Pro and Business plans and switched on by default for Enterprise, and that availability now covers the European Economic Area, the UK and Switzerland. A dot has its own cloud computer, works across connected email, calendar and files (Google, Microsoft or iCloud), keeps context between conversations and can act while the user is away; it drafts an email and waits for approval before sending, every purchase must be approved, and the Wallet payment feature is for US users only. OpenAI describes the allowance on these plans only as temporarily extended usage, with no number and no end date; a dot has to be created in the desktop app or on the desktop web, and access may take several days to arrive. Tasks that a dot starts in ChatGPT Work or Codex count against those tools' allowances, which OpenAI scheduled to reset for paying accounts on 2 December as it moves them to one shared pool, according to Dataconomy. At the same briefing OpenAI said that more than 100 million people and businesses now pay for ChatGPT, up from 50 million in February. The pages read do not mention Edu accounts or age limits.",
+      "why": "From this week a student or colleague on the 20-dollar plan in Spain can have an agent that reads their inbox, watches deadlines and works overnight. That changes what it can mean to say that someone used ChatGPT, and it raises a plain privacy question before anyone connects a university mailbox to it.",
+      "confidence": "primary",
+      "verify": "OpenAI's announcement and its help page were read. They disagree: the help page, which carries no date, still describes a Pro-only rollout that excludes Europe and says Enterprise access is off until an administrator enables it. ChatGPT's release notes could not be opened. The 100 million figure comes from TechCrunch's and Tech-ish's accounts of a press briefing, not from an OpenAI page.",
+      "sources": [
+        {
+          "label": "OpenAI: Bringing dots to more people in ChatGPT, 2 Dec 2026",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "label": "OpenAI help: Getting started with your dot",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+        },
+        {
+          "label": "TechCrunch, 2 Dec 2026",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        },
+        {
+          "label": "MakeUseOf on the temporary limits, 2 Dec 2026",
+          "url": "https://www.makeuseof.com/chatgpt-plus-dots-temporary-usage-limits/"
+        },
+        {
+          "label": "Tech-ish on 100 million subscribers, 2 Dec 2026",
+          "url": "https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/"
+        },
+        {
+          "label": "Dataconomy on the usage reset, 1 Dec 2026",
+          "url": "https://dataconomy.com/2026/12/01/openai-schedules-global-chatgpt-work-and-codex-usage-reset"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261130-universities-1",
+      "date": "2026-11-30",
+      "actor": "universities",
+      "kind": "watch",
+      "mag": 3,
+      "title": "Turnitin reports a seven-week intrusion; several UK universities pause or restrict it",
+      "summary": "Turnitin's chief executive, Chris Caren, wrote to customers on 30 November that intruders had access to systems behind four products (Similarity, SimCheck, iThenticate and Feedback Studio) from 1 October to 23 November, according to three security news sites that describe the letter. The company says that names and email addresses of a subset of users may have been accessed, that it has no indication that student papers were, and that ExamSoft, Gradescope, LiftUpp and ProctorExam were not affected; it has not said how many institutions or countries are involved, and no group has claimed the attack. BreachNews lists UK universities that have paused or restricted Turnitin, among them Leeds, Liverpool, Brunel, Ulster, Queen's Belfast, UCL and Imperial. Turnitin's forensic firm, Kroll, is to send each affected institution its findings by 14 December, and institutions have until 8 January to ask Turnitin to notify individuals on their behalf. None of the reports names a Spanish institution, says that the AI writing detector was touched or links the intrusion to AI tools.",
+      "why": "If your university uses Turnitin, expect questions from students and possibly a change in how work is submitted in the last weeks of term. Until the institution-level notices arrive, treat any email that mentions Turnitin, a plagiarism report or an AI check with suspicion, and ask your IT service whether your institution is affected.",
+      "confidence": "reported",
+      "verify": "Turnitin's own letter, on its help centre, was not read; everything here is the company's position as three security news sites report it, and it may change after 14 December. The list of universities comes from BreachNews and Gridinsoft, not from Turnitin.",
+      "sources": [
+        {
+          "label": "BreachNews, 30 Nov 2026, updated 2 Dec",
+          "url": "https://breachnews.com/breaches/turnitin-says-attackers-accessed-integrity-systems-for-7-weeks-names-and-emails-exposed/"
+        },
+        {
+          "label": "GBHackers, 1 Dec 2026",
+          "url": "https://gbhackers.com/turnitin-cyberattack/"
+        },
+        {
+          "label": "Gridinsoft, 1 Dec 2026",
+          "url": "https://blog.gridinsoft.com/turnitin-data-breach-student-submissions/"
+        },
+        {
+          "label": "Times Higher Education, 3 Dec 2026",
+          "url": "https://www.timeshighereducation.com/news/universities-urged-upgrade-cybersecurity-face-ai-threat"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261130-anthropic-1",
+      "date": "2026-11-30",
+      "actor": "anthropic",
+      "kind": "research",
+      "mag": 3,
+      "title": "Anthropic publishes a Claude-found quantum attack on lattice encryption; not practical",
+      "summary": "On the evening of 30 November Anthropic published four papers, with proofs checked by machine in Lean 4, in which unreleased Claude models analyse the lattice problems behind ML-KEM and ML-DSA, the encryption and signature standards chosen to resist quantum computers. One paper gives a quantum algorithm that beats known methods on certain structured lattice problems, but only at sizes far beyond those in use. The Cryptography Incident Review Group, 21 cryptographers who received the results on 16 November, calls the scale of the attack galactic, rates the risk to the deployed standards as low, expects the attack to be improved, and advises keeping to the migration, using the highest security level an application allows and combining schemes built on different mathematics. The other three papers, on unstructured lattices, are reported to strengthen confidence in them. The work is not about RSA, despite a rumour that Elon Musk repeated on 29 November. The theorist Scott Aaronson called it a major development in cryptanalysis but no imminent danger, and Ben Recht wrote that the results did not need an embargo. The reports name no model, running time or cost, and say nothing of peer review or of a response from NIST, the US standards body.",
+      "why": "This is the cryptography result that the last edition could report only as a rumour. Nothing you use is less safe today, but a foundation chosen for the coming decades has been dented by a model, and the checking was done by a volunteer panel in two weeks. It is a good case for a class on how to read an alarming headline.",
+      "confidence": "reported",
+      "verify": "Anthropic announced the papers in a post on X and in a public code repository, neither of which was read; the Anthropic research page that searches return is its July 2026 post on other cryptography results. Fortune, SecurityWeek, The Hacker News and Techzine were read. The review group's statement itself was not.",
+      "sources": [
+        {
+          "label": "Fortune, 1 Dec 2026",
+          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+        },
+        {
+          "label": "SecurityWeek, 1 Dec 2026",
+          "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
+        },
+        {
+          "label": "The Hacker News, 1 Dec 2026",
+          "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+        },
+        {
+          "label": "Techzine, 1 Dec 2026",
+          "url": "https://techzine.eu/news/security/146175/anthropic-cracks-the-math-behind-pqc-but-practical-security-remains-intact"
+        },
+        {
+          "label": "Anthropic's July 2026 post on earlier cryptography results",
+          "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261202-universities-1",
+      "date": "2026-12-02",
+      "actor": "universities",
+      "kind": "policy",
+      "mag": 3,
+      "title": "US agencies and eight tech firms urge a faster move to post-quantum encryption",
+      "summary": "On 2 December the NSA, CISA and the Office of the National Cyber Director issued an advisory which, as Fortune describes it, says that recent AI advances pose no immediate and widespread threat to current cryptography, while noting that AI companies have disclosed discoveries that affect some cryptography in use. Late the same day Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urged organisations and governments to speed up the migration to post-quantum standards as soon as possible. Cloudflare's chief executive, Matthew Prince, went further in a post of his own: he said the companies had been briefed on something and that anything relying on RSA or elliptic-curve cryptography should be assumed to be at risk. He gave no details, and the advisory as reported does not say that. Times Higher Education reported on 3 December that the UK's National Cyber Security Centre told a Jisc conference that universities should identify their critical software by 2028, with the key migration steps complete by January 2031.",
+      "why": "The sources disagree about how urgent this is, and nobody has published evidence that the encryption in use today is broken. The practical point for a university is dull and real: research data, student records and long-lived archives need an inventory and a migration plan, and that is a question for your IT service, not something a teacher can fix alone.",
+      "confidence": "reported",
+      "verify": "Neither the joint statement, which is on Anthropic's site, nor the US advisory was read; CNBC's report could not be opened. Fortune and Times Higher Education were read in full, and Prince's remark also appears on Simon Willison's weblog.",
+      "sources": [
+        {
+          "label": "Fortune on the joint statement, 3 Dec 2026",
+          "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
+        },
+        {
+          "label": "Times Higher Education, 3 Dec 2026",
+          "url": "https://www.timeshighereducation.com/news/universities-urged-upgrade-cybersecurity-face-ai-threat"
+        },
+        {
+          "label": "Simon Willison's weblog, entry of 3 Dec 2026",
+          "url": "https://simonwillison.net/"
+        },
+        {
+          "label": "CNBC, 3 Dec 2026 (not read)",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261130-anthropic-2",
+      "date": "2026-11-30",
+      "actor": "anthropic",
+      "kind": "policy",
+      "mag": 3,
+      "title": "Anthropic delays its next model's training to January; Amodei wants a legal speed limit",
+      "summary": "In an essay published on 30 November, Anthropic's chief executive Dario Amodei says the company has put back the pretraining of its next model by at least six weeks, from November to January, to improve the security of its model weights and the quality of its alignment work, and that no incident prompted the delay. He says dozens of technical staff have moved to safety and security work, with more than 100 to follow, and that as an experiment a newly trained frontier model will not be used for capabilities research in its first 14 days. He asks for a law with mandatory outside testing that can block a release, evaluators embedded in the labs, and a waiting period of perhaps 60 to 90 days before a significantly more capable model may be used to improve its successors; he rejects a general pause, and he calls the company's own steps experiments, not permanent commitments. Critics quoted by TechCrunch say the periods are too short, and one argues that Anthropic's lobbying record points the other way. The essay does not mention the training limit on Fable 5.2 or the redacted METR report, and gives no name or date for the next model.",
+      "why": "For planning: do not expect a new Claude flagship early in the new year. For teaching: it is a rare primary text in which the head of a lab argues for slowing his own industry while still competing in it, and students can test the argument against the critics' point that the proposed limits are short and, for now, voluntary.",
+      "confidence": "primary",
+      "verify": "The essay, on Amodei's own site, was read in full; its header gives the month only, and the date of 30 November comes from TechCrunch. A Gizmodo report could not be opened.",
+      "sources": [
+        {
+          "label": "Dario Amodei: We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "label": "TechCrunch, 30 Nov 2026",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261202-google-1",
+      "date": "2026-12-02",
+      "actor": "google",
+      "kind": "product",
+      "mag": 3,
+      "title": "Gemini Tasks is reported free in about 190 countries; Europe is left out for now",
+      "summary": "Google's agent mode, Tasks in Gemini, which became free in six countries on 17 November, was extended on 2 December to about 190 countries and territories, according to Android Headlines, which quotes a post from the Gemini account. A Google blog post of 3 December confirms the free rollout for the Middle East and North Africa. Tasks carries out multi-step jobs in the background across Gmail, Calendar, Docs, Sheets, Drive and the open web, up to 15 at a time according to the report, and pauses before critical steps. Android Headlines says that Europe is the main region missing and that Google has given no date for it. Google's release notes had no entry for the expansion when read on 3 December, and none of the pages lists the countries, states a limit for free users or says whether the UK or Switzerland is included.",
+      "why": "Agents are now free from Google in most of the world and included in the 20-dollar plan from OpenAI in Europe. Students outside Europe get Google's at no cost; yours, for now, apparently do not, which is worth knowing before you assume what a visiting or online student has to hand.",
+      "confidence": "reported",
+      "verify": "The figure of 190 countries and the exclusion of Europe rest on Android Headlines and the post it quotes. Google's regional blog post was read; its release notes were read in part, newest entries first, and showed nothing after 19 November.",
+      "sources": [
+        {
+          "label": "Android Headlines, 2 Dec 2026",
+          "url": "https://androidheadlines.com/2026/12/google-gemini-tasks-free-expansion-190-countries.html"
+        },
+        {
+          "label": "Google blog for the Middle East and North Africa, 3 Dec 2026",
+          "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/"
+        },
+        {
+          "label": "Google's post of 17 Nov 2026 on Tasks",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+        },
+        {
+          "label": "Gemini release notes",
+          "url": "https://gemini.google/release-notes/"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261202-google-2",
+      "date": "2026-12-02",
+      "actor": "google",
+      "kind": "release",
+      "mag": 3,
+      "title": "Google releases Gemini 4 Live for voice and a live translator for more than 70 languages",
+      "summary": "Google announced two real-time audio models on 2 December. Gemini 4 Live begins to answer in 0.39 seconds, which Google says is more than three times faster than Gemini 3.8 Live, and is available to everyone in Gemini Live and Search Live. Gemini 4 Live Translate translates speech as it is spoken across more than 70 languages, starting in under two seconds, in the Google Translate app on Android and iOS worldwide with any headphones, and in Google Meet for eligible subscribers and Workspace customers. Developers get both in preview through AI Studio and the Live API. The post gives no prices and no list of countries for Live, and its benchmark figures are Google's own.",
+      "why": "Live translation in an ordinary phone app with ordinary headphones is of direct use in a multilingual classroom, for visiting students and in office hours. Try it with a colleague in two languages before relying on it: the post offers no independent measure of accuracy.",
+      "confidence": "primary",
+      "sources": [
+        {
+          "label": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate, 2 Dec 2026",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261201-universities-1",
+      "date": "2026-12-01",
+      "actor": "universities",
+      "kind": "research",
+      "mag": 3,
+      "title": "Gallup: US employers rank skill with AI tools last of eight; communication comes first",
+      "summary": "Lumina Foundation and Gallup published the second year of their What Employers Value study on 1 December, from web interviews with 2,500 US employers who make hiring decisions, carried out from 5 to 18 August. Asked which skills are very important in entry-level candidates, 83% said communication, 69% civil discourse, 68% critical thinking and 65% adaptability; the ability to use AI tools came last of eight at 30%. Two thirds (68%) say AI has changed the skills they look for. On entry-level hiring, 34% say AI has increased it, 23% that it has reduced it and 42% that it has made no difference; 48% expect AI to make a degree more important within five years and 26% less. Critical thinking is the skill employers find hardest to hire, with 48% calling it difficult. The sample is an unweighted opt-in panel with no margin of error, and the answers are perceptions, not hiring records.",
+      "why": "A useful counterweight when students say that only AI skills will matter. The employers in this survey want graduates who can explain, argue civilly and think, and who can judge what an AI produces; a course that uses AI should be able to say which of those it trains.",
+      "confidence": "primary",
+      "verify": "Gallup's article and its methods section were read in full, as was Inside Higher Ed's report. NPR's report refused to open.",
+      "sources": [
+        {
+          "label": "Gallup: AI Is Changing Hiring, but Human Skills Still Valued Most, 1 Dec 2026",
+          "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx"
+        },
+        {
+          "label": "Inside Higher Ed, 2 Dec 2026",
+          "url": "https://www.insidehighered.com/news/students/careers/2026/12/02/ai-era-employers-want-workers-human-skills"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261202-universities-2",
+      "date": "2026-12-02",
+      "actor": "universities",
+      "kind": "research",
+      "mag": 3,
+      "title": "AAUP report: cuts in support, not enthusiasm, push US faculty towards AI",
+      "summary": "The American Association of University Professors published The State of AI in Higher Education on 2 December, written by its Committee on Technology and Higher Education, which Britt Paris of Rutgers chairs. It rests on an open-ended questionnaire sent to 1,999 members, half of them part-time, which drew more than 200 replies, about 10%, and on conversations with local chapters; the report itself calls the study small and not generalisable. Most respondents describe conditional use for routine tasks such as formatting, documentation and debugging, driven by cuts in staff and resources, and say that AI adds work (learning tools, checking output, policing student use) as well as removing it; some refuse it over quality, intellectual property or because it skips the thinking that is the point. The committee wants institutions to be open about their AI contracts, to stop signing multimillion-dollar deals over the heads of faculty, and to treat AI as a matter for shared governance. Paris told Inside Higher Ed that in many professors' hands AI is a tool of austerity.",
+      "why": "The report gives no percentages, so it cannot be cited as a measure of anything. Its value is the question it puts: when your institution buys an AI licence, what support is it replacing, who decided, and what does it cost? Those can be asked in any department meeting.",
+      "confidence": "primary",
+      "verify": "The AAUP page is long and was read only in part: about the first half directly, the rest through an automatic summary. The PDF was not opened. Inside Higher Ed's report was read in full.",
+      "sources": [
+        {
+          "label": "AAUP: The State of AI in Higher Education, December 2026",
+          "url": "https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education"
+        },
+        {
+          "label": "Inside Higher Ed, 3 Dec 2026",
+          "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261130-mollick-1",
+      "date": "2026-11-30",
+      "actor": "mollick",
+      "kind": "essay",
+      "mag": 3,
+      "title": "Mollick: AI is still a single-player tool, and organisations gain little from it",
+      "summary": "In a post of 30 November, The Organizational AI Gap, Ethan Mollick argues that small teams of two or three people are becoming far more productive with AI while their organisations see little of it, because each person works with a private assistant. He sorts the ways of making AI work for groups into four: AI as a teammate, shared libraries of written skills, factories run by agents with or without human checkpoints, and AI as the management layer of an organisation. He cites a Google study in which an AI teammate placed in more than 20 real teams for five months was useful but socially clumsy, and another in which good skills were hard to find among useless ones. His advice is to build three capacities (people who know the work, a lab that tests and maintains the skills, and leadership that decides what they are for) and to use AI to do more, not only to cut costs. He presents most of this as suspicion and early observation, and the post says nothing about teaching.",
+      "why": "A department is an organisation too. If three colleagues have each built their own prompts and agents for rubrics or course design, the gain stays with them. The post is a reason to ask what a shared, maintained set of methods would look like, and who would own it.",
+      "confidence": "primary",
+      "verify": "The post was read in full. The newsletter's home page showed no list of posts, so whether anything newer exists was not confirmed.",
+      "sources": [
+        {
+          "label": "Ethan Mollick: The Organizational AI Gap, 30 Nov 2026",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261201-openai-1",
+      "date": "2026-12-01",
+      "actor": "openai",
+      "kind": "research",
+      "mag": 2,
+      "title": "UK institute: two released OpenAI models break into its hardest test network in every run",
+      "summary": "The UK's AI Security Institute reported on 1 December that two released OpenAI models, tested with their cyber safeguards switched off, compromised Zero Energy, a simulated company network designed with the National Cyber Security Centre that has no planted way in. GPT-6.2 Astra succeeded in all 12 runs, at a median cost of 168 dollars and in 5 hours 18 minutes at its fastest; GPT-6 Astra succeeded in all 11 runs that completed, and the older GPT-5.6 Sol in none. No model from another lab was tested on this network. The institute calls the results a floor, not a ceiling, and notes that nobody was defending the network, that it is simulated, and that a misconfiguration gave the models more access than intended. Separately, OpenAI said on 1 December that a security model, GPT-6.2 Cyber, is coming soon to Amazon Bedrock for vetted customers, with no date, price or benchmark.",
+      "why": "A note for the record, and for colleagues who teach security. The test measures attack with no defenders and with safeguards removed, so it shows what the model can do, not what a member of the public can make it do. It helps to explain why university IT services are nervous, although no report links AI to the Turnitin intrusion.",
+      "confidence": "primary",
+      "verify": "The institute's blog post was read in full; its technical report was not opened. OpenAI's help page on access to its security models could not be opened, and one news headline that says GPT-6.2 Cyber has been released overstates what OpenAI announced.",
+      "sources": [
+        {
+          "label": "AI Security Institute blog, 1 Dec 2026",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "label": "OpenAI and AWS expand partnership, 1 Dec 2026",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        },
+        {
+          "label": "Cybersecurity News on GPT-6.2 Cyber, 2 Dec 2026",
+          "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261201-anthropic-1",
+      "date": "2026-12-01",
+      "actor": "anthropic",
+      "kind": "business",
+      "mag": 2,
+      "title": "Claude and OpenAI models are to run inside customers' own data centres through AWS",
+      "summary": "At its re:Invent conference Amazon Web Services announced that Claude will run on customers' own premises for the first time, through AWS AI Factories, in which AWS installs and operates a full AI stack on site. Techzine reports that the offer is aimed at regulated organisations and government agencies and names no models, dates, regions or prices. OpenAI announced on 1 December that its models will be offered in the same way. Anthropic's release notes record that Claude Managed Agents became available in beta on Amazon Bedrock on 1 December, operated and billed by AWS, and that Claude Sonnet 4.5 was retired on the API on 30 November as scheduled.",
+      "why": "A note for the record. Running a model on site answers the objection that sensitive data must not leave the building, but at a scale (Techzine cites 5 to 10 megawatts per site) that suits governments and banks, not a faculty. For a university the realistic routes remain a cloud contract or a small open model on its own machines.",
+      "confidence": "primary",
+      "verify": "Anthropic's release notes were read for the period from 24 November to 3 December only; OpenAI's announcement was read in full. The on-site offer for Claude is described from Techzine, not from an Anthropic or AWS page.",
+      "sources": [
+        {
+          "label": "Claude Platform release notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "label": "Techzine, 2 Dec 2026",
+          "url": "https://www.techzine.eu/news/infrastructure/146246/aws-takes-claude-on-premises-for-the-first-time/"
+        },
+        {
+          "label": "OpenAI and AWS expand partnership, 1 Dec 2026",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261202-elsewhere-1",
+      "date": "2026-12-02",
+      "actor": "elsewhere",
+      "kind": "business",
+      "mag": 2,
+      "title": "Jeff Dean's new company, Discovery Loop, raises 1.2 billion dollars to automate research",
+      "summary": "TechCrunch reported on 2 December that Discovery Loop, founded by the former Google chief scientist Jeff Dean with Sanjay Ghemawat, Quoc Le and Oriol Vinyals, has raised a seed round of 1.2 billion dollars led by Radical Ventures and Khosla Ventures, with Alphabet among the investors; no valuation was given. The company, a public benefit corporation with 43 staff, says it will use AI to run research experiments and has described no product. Dean, who left Google in August, claims that its engineers are at least ten times as productive per person, which is his own figure.",
+      "why": "A note for the record: some of the people who built Google's AI are now betting that the next product is AI that does research. It belongs beside Anthropic's request for a speed limit on exactly that.",
+      "confidence": "reported",
+      "sources": [
+        {
+          "label": "TechCrunch, 2 Dec 2026",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        }
+      ],
+      "edition": "2026-12-03",
+      "baseline": false
+    },
+    {
+      "id": "261202-zhipu-1",
+      "date": "2026-12-02",
+      "actor": "zhipu",
+      "kind": "watch",
+      "mag": 1,
+      "title": "Headline only: Digitimes says Chinese models have slipped out of a top-ten ranking",
+      "summary": "Searches on 3 December found no new model from DeepSeek, Moonshot, Alibaba or Zhipu since the last edition. A Digitimes article of 2 December carries the headline that US curbs now follow the chip overseas and that China's AI models have slipped out of the top ten; its address refers to Z.ai, DeepSeek and Google. The page refused to open, so which ranking is meant, and on what date, is not known here. The last edition reported, also from headlines, that a US chip rule and measures against copying were delaying Zhipu's and Moonshot's next models.",
+      "why": "Watch item only. If you recommend Chinese open models to students because they are free to download, their distance from the leading closed models may be growing; check a current leaderboard before repeating either claim.",
+      "confidence": "headline",
+      "verify": "Only the headline was seen. Read the article, and a current leaderboard, before relying on this.",
+      "sources": [
+        {
+          "label": "Digitimes, 2 Dec 2026 (not read)",
+          "url": "https://digitimes.com/news/a20261202PD224/chips-z.ai-deepseek-google-launch.html"
+        }
+      ],
+      "edition": "2026-12-03",
       "baseline": false
     }
   ]
