@@ -38,8 +38,8 @@ window.AIWATCH = {
     "name": "AI Watch",
     "owner": "Juan Carlos",
     "cadence": "Mondays and Thursdays",
-    "updated": "2026-12-14",
-    "next": "2026-12-17",
+    "updated": "2026-12-17",
+    "next": "2026-12-21",
     "disclosure": "Researched and written by Claude, an Anthropic model, running on a schedule. It reports on Anthropic and on its competitors, so treat the magnitude scores as one editor's judgement and follow the links before you rely on anything.",
     "scale": [
       {
@@ -211,19 +211,19 @@ window.AIWATCH = {
       "state": "GPT-6.3 Astra (flagship), GPT-6.2 Sol (workhorse)",
       "since": "2026-12-11",
       "open": "Closed",
-      "note": "Astra 6.3 is for Plus, Pro, Business, Edu and Enterprise accounts; Free and Go are not mentioned. API per million tokens: 8 and 40 dollars, unchanged. It scores 64 on the Artificial Analysis index, one point behind Fable 5.2. Nothing has been said about Sol",
+      "note": "Astra 6.3 is for Plus, Pro, Business, Edu and Enterprise accounts; Free and Go do not get it. API per million tokens: 8 and 40 dollars. Since 14 and 15 Dec the Chat and Work tabs are one and ChatGPT and Codex share one allowance on Plus, Pro and Business; subscribers report that it runs out faster. The Skydive computer agent of 14 Dec is for Pro accounts outside the EEA, UK and Switzerland and for Business Premium, on the Mac only, as reported",
       "item": "261211-openai-1",
-      "changed": "2026-12-14"
+      "changed": "2026-12-17"
     },
     {
       "actor": "google",
       "section": "models",
-      "state": "Gemini 4 Carbon (flagship), Gemini 4 Neon (mid-range), Gemini 4 Hydrogen (everyday)",
+      "state": "Gemini 4 Carbon (flagship), Gemini 4 Neon (mid-range), Gemini 4 Hydrogen (everyday); Gemini Titanium (cyber-security, vetted partners only)",
       "since": "2026-11-10",
       "open": "Closed",
-      "note": "Neon is the mid-range model for AI Pro, Ultra and the API; Hydrogen is the model of the free tier. Carbon's introductory API price was due to end on 30 Nov. Gemini 4 Live (voice) and Live Translate added on 2 Dec",
+      "note": "Neon is the mid-range model for AI Pro, Ultra and the API; Hydrogen is the model of the free tier. Gemini 4 Argon left the API on 15 Dec. Titanium, announced 16 Dec, is only for partners vetted under Fairwind Beacon, at 6 and 30 dollars per million tokens. The free Gemini Agent of 14 Dec is in the US, Canada, Australia and South Korea, not in the EU or the UK",
       "item": "261110-google-1",
-      "changed": "2026-12-03"
+      "changed": "2026-12-17"
     },
     {
       "actor": "deepseek",
@@ -231,9 +231,9 @@ window.AIWATCH = {
       "state": "DeepSeek V4.1 Flash, V4 Pro",
       "since": "2026-09-10",
       "open": "Open weights, MIT licence. Policy of 3 Dec: a future model at frontier level may be kept closed",
-      "note": "Flash updated 17 Oct; V4.1 Pro named, no date. No model has been withheld so far",
-      "item": "261017-deepseek-1",
-      "changed": "2026-12-07"
+      "note": "Flash updated 14 Dec (V4.1-Flash-1214: parallel tool calls and computer use; weights under the MIT licence, as reported); V4.1 Pro named, no date. No model has been withheld so far",
+      "item": "261214-deepseek-1",
+      "changed": "2026-12-17"
     },
     {
       "actor": "moonshot",
@@ -313,24 +313,6 @@ window.AIWATCH = {
   ],
   "dates": [
     {
-      "date": "2026-12-14",
-      "what": "Turnitin's forensic firm is due to send each affected institution its findings on the intrusion, as reported",
-      "actor": "universities",
-      "url": "https://breachnews.com/breaches/turnitin-says-attackers-accessed-integrity-systems-for-7-weeks-names-and-emails-exposed/"
-    },
-    {
-      "date": "2026-12-14",
-      "what": "The separate Claude Design site closes; Claude Design now lives inside Claude, according to a tracker of Anthropic's release notes",
-      "actor": "anthropic",
-      "url": "https://releasebot.io/updates/anthropic/claude"
-    },
-    {
-      "date": "2026-12-15",
-      "what": "The gemini-4-argon model leaves the Gemini API and requests are rerouted to Gemini 4 Carbon at Carbon's prices, according to a release tracker",
-      "actor": "google",
-      "url": "https://releasebot.io/updates/google/gemini-api"
-    },
-    {
       "date": "2026-12-17",
       "what": "Gems in personal Gemini accounts are due to be removed, as reported; check Google's help page",
       "actor": "google",
@@ -365,6 +347,18 @@ window.AIWATCH = {
       "what": "Deadline for institutions to ask Turnitin to notify affected individuals on their behalf, as reported",
       "actor": "universities",
       "url": "https://breachnews.com/breaches/turnitin-says-attackers-accessed-integrity-systems-for-7-weeks-names-and-emails-exposed/"
+    },
+    {
+      "date": "2027-01-08",
+      "what": "The separate Claude Science app stops for Enterprise accounts; it stopped on 16 December for other paid plans, according to a tracker of Anthropic's release notes",
+      "actor": "anthropic",
+      "url": "https://releasebot.io/updates/anthropic"
+    },
+    {
+      "date": "2027-01-12",
+      "what": "Gemini API: cache writes on Gemini 4 models start to cost 1.25 times the input price, according to a tracker of Google's release notes",
+      "actor": "google",
+      "url": "https://releasebot.io/updates/google/gemini-api"
     },
     {
       "date": "2027-01-22",
@@ -699,6 +693,33 @@ window.AIWATCH = {
         "If a custom GPT used in a course stopped working on Friday, the conversations held with it should still be in each user's history, by the guides read. Only its creator or a workspace administrator can migrate it to a plugin, the plugin starts private, and access to the old GPT does not carry over: share the plugin with the class again and ask one student to test it.",
         "Set the cryptographers' letter beside Anthropic's usage policy as a seminar text. Ask students to define the 'narrow safeguards' the letter calls for, to say who should decide who counts as a qualified researcher, and to argue the company's side. Five signatories work at Carlos III, IMDEA Software and Pompeu Fabra, so a guest for the session is within reach.",
         "Borrow the one exercise from Cornell's 90-minute course that needs no software: in the first session of next term, each student writes a personal policy on when they will and will not use AI in your subject, after you have explained the course rules. Collect the policies, return them before the first assessed task and ask whether they held."
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "number": 12,
+      "label": "Edition 12: agents at the controls, a degree nobody studied for, and courts asked to stop the frontier",
+      "headline": "OpenAI and Google release agents that work a computer, with personal accounts in Europe left out; an agent is reported to have earned an online degree",
+      "lede": "The half-week belongs to agents, programs that operate a computer instead of answering in a chat window. On Monday 14 December OpenAI began releasing Skydive, which watches the screen of a Mac as live video and works the mouse and keyboard by voice or text, to its Pro accounts outside the European Economic Area, the UK and Switzerland and to Business Premium accounts everywhere; on the same day Google put a free Gemini Agent into its app in the United States, Canada, Australia and South Korea, with the EU and the UK left out for now, and DeepSeek updated its open Flash model with computer use. The same Monday a software engineer wrote in the New York Times that an agent had completed all 22 courses of an online associate degree for him, supplying his answers in the video oral examinations as well, without being flagged; the college is reviewing the case. For anyone who pays for ChatGPT the practical change is elsewhere: since 14 and 15 December the Chat and Work tabs are one and ChatGPT and Codex draw on a single allowance, and subscribers report that it now runs out much faster; OpenAI's help page says only that most people should not have to wait for a reset more often than before. On 16 December Google announced Gemini Titanium, a cyber-security model for vetted partners only, with results that nobody outside Google and its partners has checked, and four US states asked a federal court to stop the training and release of the most advanced models until they are independently verified as safe; a day later advocacy groups asked a California court for a freeze that, by Axios's reading, could reach a model already released. For universities: Inside Higher Ed's surveys of the year find that nearly nine in ten US faculty trust the authenticity of student work less because of AI and that a quarter of students have changed how they write to avoid a false flag from a detector; an Associated Press report describes office hours emptying as students study alone with chatbots; and a randomised trial across 19 universities, posted in November and missed by earlier editions, found that AI tools designed by instructors raised scores in supervised examinations. The Electronic Frontier Foundation sided with the cryptographers, Anthropic moved Claude Science inside Claude, and two unconfirmed reports complete the edition. Noted without an item: Turnitin's help page, updated on 15 December and read for this edition, says that affected institutions have received their findings from the forensic firm Kroll, and the deadline of 8 January to ask Turnitin to notify individuals stands; a tracker of Google's release notes confirms that Gemini 4 Argon left the API on 15 December, and Google also released Gemini Decision 2, a model that returns probabilities instead of text, and the music model Lyria 4; digests report that Anthropic, OpenAI and Meta blocked a Moscow-based network that used their tools to recruit people for what was presented as non-combat work, that police in Texas arrested a man after Anthropic reported alleged threats made in a Claude conversation, that Anthropic counted about 43,000 agents running at once beside about 5,300 employees in October, and that its Economic Index finds faster productivity growth in the industries most exposed to AI with no clear effect on pay; a widely shared demonstration in which GPT-6.3 Astra is said to guess phone passcodes from video of the typing hand has no named author and appears to have been filmed in ideal conditions; OpenAI told Bloomberg, as relayed by The Next Web, that the thousand largest websites now block its agents less than half as often as before, with Amazon, eBay and United Airlines still refusing; Anthropic is reported to be in talks to borrow about 17 billion dollars for Nvidia chips; and a weekly brief, which gives no links, says that Duke's arts and sciences council voted 29 to 1 for a faculty say in AI contracts and that the University of Virginia will extend ChatGPT Edu to all students and staff in the new year. Searches and pages read found no new flagship model from Anthropic, OpenAI or Google's main Gemini line, nothing from Moonshot, Alibaba or Zhipu beyond what the items say, no essay by Ethan Mollick since 30 November, nothing new on MIT's own AI rules, nothing from CRUE, the Spanish ministry or AESIA, no reply from Anthropic or OpenAI to the cryptographers' letter, and no new fact on the EU's possible proceedings against the two companies. A note on method: 62 pages were requested and 54 were read, several of them only in part; 7 failed at their own sites, and one request, for a tracker's copy of the ChatGPT release notes, asked for an approval that nobody was there to give. Under this briefing's rules no further page was opened after that, so OpenAI's and Google's own announcements of their agents and the New York Times essay were not read, and those items rest on press reports. Each item's confidence mark says what it rests on.",
+      "takeaways": [
+        {
+          "title": "An agent can now sit a whole online course",
+          "text": "One man's account, at one small online college, describes an agent that handed in every essay, took every test and fed him the answers in each video oral, for 22 courses. Nothing in it needed unusual tools, and this week OpenAI, Google and DeepSeek each put computer-operating agents in more hands. The identity check proved who was on the call, not who was thinking. The trial at 19 universities in this edition measured learning the only way that still holds: a supervised examination in the room."
+        },
+        {
+          "title": "Europe gets the agents later and the limits now",
+          "text": "Skydive excludes personal Pro accounts in the EEA, the UK and Switzerland, and Google's free agent starts in four countries with Europe promised nothing firmer than early next year. The merged allowance in ChatGPT, by contrast, applies to Plus, Pro and Business subscribers wherever they are. A student in Spain who pays 20 dollars a month may find, this week, less room than before and has none of the new tools; a class with students in several countries no longer has the same assistant."
+        },
+        {
+          "title": "The argument over the strongest models has reached the courts",
+          "text": "Until now the limits on frontier models were set by the companies: Mythos for verified organisations, the ban on cryptanalysis, and now Google's Titanium for vetted partners. Four states and a group of advocacy organisations are asking judges to set them instead, and to halt training until outsiders verify safety. The digital-rights group EFF objects from the other side that the companies' own restrictions shut out the researchers who repair things. Who decides, and on whose evidence, is now the question in all three disputes."
+        }
+      ],
+      "classroom": [
+        "Take one course that you assess wholly or mostly online and list every step a student completes through a website: quizzes, uploads, forum posts, a video oral. Mark each step that a program holding the student's login could do, and each where you check only identity. Then add one supervised element, or one unscripted follow-up on the student's own submitted work, before next term.",
+        "Put one figure from Inside Higher Ed's surveys to your class, anonymously: have you changed how you write so that a detector will not flag you? A quarter of US students said yes. Discuss what was lost when they did, and state plainly whether detector scores play any part in your marking.",
+        "If you or your students pay for ChatGPT, open the usage page this week and note how fast the allowance falls in ordinary work: since 15 December chat, voice and Codex draw on the same allowance. Before a deadline, use a lower reasoning setting for routine questions and keep the highest one for the problem that needs it.",
+        "For a seminar in law, ethics or policy: the four states argue that training the most advanced AI is an 'abnormally dangerous activity', a category made for things like blasting. Ask students to argue both sides, to say who should verify that a model is safe, and to compare a court order with the companies' own restrictions and with the EFF's objection to them."
       ]
     }
   ],
@@ -5168,6 +5189,422 @@ window.AIWATCH = {
         }
       ],
       "edition": "2026-12-14",
+      "baseline": false
+    },
+    {
+      "id": "261214-universities-1",
+      "date": "2026-12-14",
+      "actor": "universities",
+      "kind": "watch",
+      "mag": 3,
+      "title": "An AI agent completed a 22-course online degree; the college is reviewing it",
+      "summary": "Riley Walz, a software engineer, wrote in a guest essay in the New York Times dated 14 December that an AI agent had earned him a degree. By the press accounts read, he enrolled in May 2025 at Newlane University, an accredited online college based in Utah, and received an associate of arts in general studies in September 2026 after 22 courses over about 16 months. The agent was given access to the website where students hand in work and take examinations and was told to write like a mediocre student. Each course ended with a video call of about 30 minutes with an instructor, which the college calls a course hearing: Walz appeared himself, which satisfied the identity check, while the agent listened and put answers on his screen for him to read aloud, with pauses of his own. When the college introduced a declaration of AI use partway through, the agent completed it falsely. He was never accused of cheating and told the college himself before the essay appeared. Its president, Ben Blair, said that Walz had broken the integrity rules, that students may use AI if they declare it, and that the academic council will decide what happens to the degree. Yahoo News says that Walz works for OpenAI. None of the accounts names the model, the cost or the grades, none mentions a detector or proctoring software, and one gives the duration as about four months in its subtitle and about 16 in its text. Walz wrote that cheating is lying and that he was not learning anything.",
+      "why": "It is one self-reported case at one small online college, but every safeguard in it is in common use: work handed in through a website, an identity check and a short oral examination by video. The identity check confirmed who was on the call, not who was thinking. Any course assessed wholly online should assume that an agent can do the same, and this week OpenAI, Google and DeepSeek each put such agents in more hands.",
+      "confidence": "reported",
+      "verify": "Yahoo News, Gadget Review and Ticker News were read in full. The New York Times essay, the only first-hand account, was not read, because a request for approval earlier in the run ended the reading of pages. Nothing published by Newlane was found. Check the essay, and the academic council's decision when it comes.",
+      "sources": [
+        {
+          "label": "Yahoo News, 16 December",
+          "url": "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html"
+        },
+        {
+          "label": "Gadget Review, 15 December",
+          "url": "https://www.gadgetreview.com/ai-agent-completes-22-college-courses-for-a-student-without-ever-being-flagged-for-cheating"
+        },
+        {
+          "label": "Ticker News, 15 December",
+          "url": "https://tickernews.co/ai-agent-completes-u-s-degree-triggers-college-exam-probe/"
+        },
+        {
+          "label": "New York Times: guest essay by Riley Walz, 14 December (not read)",
+          "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261214-openai-1",
+      "date": "2026-12-14",
+      "actor": "openai",
+      "kind": "product",
+      "mag": 3,
+      "title": "OpenAI's Skydive agent drives a Mac by voice; Pro accounts in Europe are excluded",
+      "summary": "OpenAI began releasing Skydive on Monday 14 December. By the reports read, it is an agent inside the ChatGPT desktop app for macOS that watches the screen as a live video feed, moves the mouse and types, can draw on the screen to show where to click, and is directed by voice or text; the user can stop it with a button, by pressing Escape twice or by moving the mouse. It goes to Pro accounts outside the European Economic Area, the UK and Switzerland and to Business Premium accounts worldwide. Four of the five reports say that Plus is not in OpenAI's announcement and one says the opposite; Free, Go and Edu are not named, Enterprise is unclear, a Windows version is promised 'soon' without a date, and no report mentions the API. Use counts against the allowance shared with ChatGPT and Codex, including time the agent spends listening in silence: if the whole allowance went to Skydive it would give about 5 hours a week on the 100-dollar Pro plan and on Business Premium, 10 on the 200-dollar plan and 25 on the 500-dollar plan, by figures relayed from OpenAI's help page. OpenAI claims that it is more than ten times faster than its earlier computer use, about 2 minutes a task instead of 11 on the OSWorld test at similar accuracy; these are its own figures. It says that it does not store screen images, video or microphone audio, but may keep a transcript, a text summary of the screen and a record of actions when a safety check fires. Analysts quoted by Computerworld object that everything on the screen is still sent to OpenAI, that a web page could plant instructions for the agent, that costs are high and hard to predict, and that the launch has no administrator policies or audit logs. Two reports name GPT-6.1 Terra as the model behind it; Computerworld says only the GPT-6 family.",
+      "why": "Few readers will have it: it needs a Mac and a Pro or Business Premium account, and personal Pro accounts in Spain and the rest of the EEA are excluded for now. It matters as a sign of where assistants are going, and because an agent that sees the whole screen sees student records, marks and email if they are open. Do not run it, or anything like it, on a machine that shows other people's data until your university has taken a position.",
+      "confidence": "reported",
+      "verify": "Computerworld, two independent explainers and a daily digest were read in full. OpenAI's announcement and its help page were not read, because a request for approval earlier in the run ended the reading of pages; the plans, regions and hours above are therefore second-hand. One newsletter says that Plus accounts are included, against the other four pages. Check OpenAI's page before telling anyone what their plan includes.",
+      "sources": [
+        {
+          "label": "Computerworld, 16 December",
+          "url": "https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html"
+        },
+        {
+          "label": "Roo's Newsletter: plans, regions and Mac only",
+          "url": "https://roo.beehiiv.com/p/is-openai-skydive-available"
+        },
+        {
+          "label": "Ahmet Balaman: pricing, weekly limits and who gets access",
+          "url": "https://ahmetbalaman.com/en/blog/chatgpt-skydive-pricing-limits-who-can-use-it-en/"
+        },
+        {
+          "label": "AI Tools Recap, 15 December",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-december-15-2026"
+        },
+        {
+          "label": "AI Weekly, 16 December (says Plus is included)",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-16"
+        },
+        {
+          "label": "OpenAI: Meet Skydive (not read)",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": "OpenAI help: Using Skydive on your Mac (not read)",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261215-openai-1",
+      "date": "2026-12-15",
+      "actor": "openai",
+      "kind": "product",
+      "mag": 3,
+      "title": "ChatGPT and Codex now share one allowance; subscribers say it runs out faster",
+      "summary": "Two changes reached ChatGPT in the days after the new model. By a digest that cites OpenAI's release notes, the Chat and Work tabs were merged on 14 December and ChatGPT and Codex now draw on one usage allowance, for Plus, Pro and Business accounts, with Enterprise in beta; TheStreet adds that voice conversations count against the same allowance. A user on OpenAI's forum dates the new limits to 15 December and reports that almost half of a five-hour allowance went in 30 minutes of GPT-6.3 Astra at its highest setting; TheStreet says that it verified the complaint to be widespread and found that the usage page listed most recent use as 'Unknown'. A Codex user reports spending the same share of a weekly allowance on about half as many tokens. No figure for the old or the new limits has been published. OpenAI's help page, as quoted, says that it expects the vast majority of people not to have to wait for a reset more often than before; no other explanation was found. Notebookcheck, which read OpenAI's help pages on 12 December, adds detail to the promise of three times the usage reported in the last edition: it applies to Plus, Pro and Business and not to Edu, Enterprise or the API; the model then had to be chosen in Work or Codex and was not in the ordinary Chat picker; Free and Go do not get it; and OpenAI's own estimate for Plus is 18 to 150 Codex messages in five hours, against 6 to 50 before. TheStreet cites an estimate by SemiAnalysis of 10,474 dollars a month for a 200-dollar Pro account used to its limit on the new model; the estimate is not OpenAI's.",
+      "why": "This is the change most likely to touch students and colleagues who pay for ChatGPT: the same subscription may now stop in the middle of a task, and coding in Codex, voice and ordinary chat all draw on one allowance. Before a deadline, look at the usage page and use a lower reasoning setting for routine questions. ChatGPT Edu is not mentioned in any report read, so ask your administrator what applies to a university licence.",
+      "confidence": "reported",
+      "verify": "TheStreet, the forum thread and Notebookcheck were read in full; the digest that dates the merger was read in part. OpenAI's release notes were not read: its help page failed at its own site, and a tracker's copy asked for an approval that nobody could give, after which no further page was opened. The forum figures are one user's. Check the usage page of your own account.",
+      "sources": [
+        {
+          "label": "TheStreet, 16 December",
+          "url": "https://www.thestreet.com/technology/chatgpt-gets-worse-after-openai-reins-in-usage-limits"
+        },
+        {
+          "label": "OpenAI community forum: thread of 16 December",
+          "url": "https://community.openai.com/t/chatgpt-plus-excessive-quota-consumption-since-december-15-a-major-downgrade-for-paying-subscribers/1433064"
+        },
+        {
+          "label": "Notebookcheck, 12 December",
+          "url": "https://www.notebookcheck.net/GPT-6-3-Astra-in-ChatGPT-Plus-3x-the-usage-but-only-in-Work.1475738.0.html"
+        },
+        {
+          "label": "Arrow AI digest (read in part)",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+        },
+        {
+          "label": "OpenAI help: shared usage limits of ChatGPT and Codex (not read)",
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits?utm_source=chatgpt.com"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261216-google-1",
+      "date": "2026-12-16",
+      "actor": "google",
+      "kind": "release",
+      "mag": 3,
+      "title": "Google's Gemini Titanium, a cyber-security model, goes to vetted partners only",
+      "summary": "Google announced Gemini Titanium on 16 December in a post by Raluca Ada Popa of Google DeepMind. It is a model for security work: finding and exploiting vulnerabilities, penetration testing, patching, reverse engineering of malware and support for security operations. The post does not mention the Gemini app. Access is through Fairwind Beacon, a new and stricter tier of Google's Fairwind programme, for operators of critical infrastructure, allied governments and authorised red-team and security research providers that pass additional vetting; the price is 6 dollars per million input tokens and 30 per million output tokens. The post names no country, does not mention universities or academic researchers, and says that more partners and government bodies will follow. Its claims are Google's own or those of its partners: Chrome's security team found 140 previously unknown vulnerabilities in Chromium with it; five researchers or groups given 48 hours reported more than 100 previously unknown flaws in critical systems, which are still being disclosed to their makers; Google's Mandiant unit saw it reach every known route to higher privileges in a test network of nine computers in under two hours; and it scores 92.2% on one public benchmark of security tasks. The post compares the model with Gemini 4 Neon and with unnamed competitors, not with Anthropic's Mythos or OpenAI's models, and links no model card or safety report; a separate evaluation document exists and was not read. CyberScoop observes that the benchmarks are largely of Google's own choosing, and a partner quoted in praise also warns of many more flaws to repair. Latent Space notes that Titanium is presented outside the Gemini 4 family and calls Fairwind Google's counterpart to the restricted programmes of Anthropic and OpenAI.",
+      "why": "All three large US labs now keep a security model behind vetting, and none of Google's headline results has been checked by anyone outside the company and its partners. For a university the consequences are practical: the software that campuses run will receive a wave of fixes found by such models, so prompt patching matters more than usual this winter, and the post does not say how an academic security group could apply.",
+      "confidence": "primary",
+      "verify": "Google's post, CyberScoop and ETV Bharat were read in full; Latent Space was read in part, about its first two fifths. Google's evaluation document and the Fairwind programme page were not read. Anthropic, a competitor of Google, is the maker of this briefing's editor.",
+      "sources": [
+        {
+          "label": "Google: Introducing Gemini Titanium for frontier cyber defense",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "label": "CyberScoop, 16 December",
+          "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+        },
+        {
+          "label": "Latent Space (read in part)",
+          "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+        },
+        {
+          "label": "ETV Bharat, 17 December",
+          "url": "https://www.etvbharat.com/en/technology/google-gemini-titanium-gemini-live-1-gemini-live-duplex-1-fairwind-beacon-enn26121701731"
+        },
+        {
+          "label": "Google DeepMind: Fairwind programme (not read)",
+          "url": "https://deepmind.google/fairwind-program/"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261214-google-1",
+      "date": "2026-12-14",
+      "actor": "google",
+      "kind": "product",
+      "mag": 3,
+      "title": "Google's free Gemini Agent starts in four countries; the EU and the UK are left out",
+      "summary": "Google added an Agent tab to the Gemini app on 14 December, by the press reports read. The agent keeps one continuous conversation, runs tasks in the background, sends a morning briefing and can compare prices, draft replies to email, add calendar entries, telephone businesses for a quote or an appointment and, in the United States only, pay through Google Pay. It works on websites in isolated virtual machines in Google's cloud and can sign in to other sites with passwords saved in the user's Google account, if the user allows it; it asks for confirmation before sending a message or buying anything. It is free, for personal Google accounts in the United States, Canada, Australia and South Korea. It is not available in the EU or the UK for now; Google is reported to say that other countries follow early next year, without naming them. One report says that users must be 18 or over and that work and school accounts are excluded; none mentions Workspace for Education, a daily limit or the model that runs it. The same report explains that the new tab replaces the switch between Chat and Tasks of the Gemini Tasks feature covered in the edition of 3 December. Separately, The Next Web reports that the Gemini app for Mac can now operate the computer itself without a subscription, in English, for adult personal accounts in the United States, India, Japan and South Korea, with Europe excluded; another report says the United States only. Google also announced two voice models: Gemini Live 1, with more than 70 languages and said to be arriving in the Gemini mobile app, and Gemini Live Duplex 1, which listens, watches and speaks at the same time and is built mainly for English. Both can be tried in Google AI Studio, by a report that gives no price or country.",
+      "why": "Google gives an agent away while OpenAI keeps its own for accounts that cost 100 dollars a month or more, and neither reaches a student with a personal account in Spain. Colleagues and students in the four countries now have a free assistant that can log in to websites and act there, which is the capability the degree case in this edition depended on. For Europe the only date offered is early next year.",
+      "confidence": "reported",
+      "verify": "Basic Tutorials, The Next Web, ETV Bharat and one independent explainer were read in full, and TechRadar in part. Google's own announcement and release notes were not read, because a request for approval earlier in the run ended the reading of pages. The sources disagree on the countries for computer use on the Mac. Check Google's post and the Gemini release notes.",
+      "sources": [
+        {
+          "label": "Basic Tutorials: Gemini Agent launches, Germany has to wait",
+          "url": "https://basic-tutorials.com/news/gemini-agent-googles-ai-agent-launches-in-the-gemini-app-germany-will-have-to-wait/"
+        },
+        {
+          "label": "TechRadar (read in part)",
+          "url": "https://www.techradar.com/ai-platforms-assistants/google-geminis-new-ai-agent-can-make-phone-calls-shop-online-and-generally-keep-your-life-on-track-but-once-again-there-is-a-catch-for-uk-and-european-users"
+        },
+        {
+          "label": "The Next Web, 15 December: computer use on the Mac",
+          "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries"
+        },
+        {
+          "label": "Pasquale Pillitteri: free agent in four countries",
+          "url": "https://pasqualepillitteri.it/en/news/42882/google-launches-free-gemini-agent-4-countries"
+        },
+        {
+          "label": "ETV Bharat, 17 December: the voice models",
+          "url": "https://www.etvbharat.com/en/technology/google-gemini-titanium-gemini-live-1-gemini-live-duplex-1-fairwind-beacon-enn26121701731"
+        },
+        {
+          "label": "Google: the new Gemini Agent (not read)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261216-elsewhere-1",
+      "date": "2026-12-16",
+      "actor": "elsewhere",
+      "kind": "policy",
+      "mag": 3,
+      "title": "Four US states ask a federal court to halt training of the most advanced AI models",
+      "summary": "On Wednesday 16 December the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire sued nine companies in the federal court for the District of Rhode Island: OpenAI, Anthropic, Meta, Google with its parent Alphabet, SpaceX, and the Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai, the maker of the GLM models. By the reports read, the complaint of about 110 pages argues that building the most advanced AI is an abnormally dangerous activity, a category of law that traditionally covers things such as blasting, and adds claims of public nuisance and negligence; some reports add consumer protection and children's privacy. The states ask for a preliminary injunction that would bar the US companies from training or releasing their 'high-risk' models until independent assessors verify that they are safe, together with compulsory safety audits, public reporting of incidents, protection for employees who speak out, a share of computing reserved for safety research and a ban on systems that improve themselves autonomously. They ask for no damages, give no numerical threshold, and say that chatbots in everyday use are not the target. OpenAI answered by calling for federal law and a federal regulator; Anthropic disputed the claims while saying that it supports strong oversight. No hearing has been set. One commentary points out that the doctrine has never been applied to software and that the Chinese defendants raise questions of jurisdiction; CyberScoop, in a passing reference, describes the case as being about safeguards against hacking. On 17 December Axios reported a second front: four advocacy groups, represented by a former attorney general of New Jersey, asked a California court to order Anthropic, Google, Meta, OpenAI and SpaceX to stop work on unreleased models more capable than those that existed when an underlying suit was filed on 12 November, and to stop automating AI research further. Axios notes that such an order could oblige OpenAI to withdraw GPT-6.3 Astra, released on 11 December, and that it is unclear how the baseline would be set, who would measure it and how it would be enforced.",
+      "why": "Nothing changes this week for anyone who uses ChatGPT, Claude or Gemini, and the states say that everyday products are not their target. The cases matter because they ask judges, not legislators or the companies, to decide when a model is too dangerous to train, and because the California request could reach a model that universities already use. The first thing to watch is a hearing date.",
+      "confidence": "reported",
+      "verify": "Axios and three secondary accounts were read in full. No complaint, court filing or attorney general's press release was found or read, and no page gives a case number. The sources differ on details: one lists Louisiana as a participant and one describes the employee protection as a ban on confidentiality agreements. Anthropic, a defendant in both cases, is the maker of this briefing's editor.",
+      "sources": [
+        {
+          "label": "Axios, 17 December: the California request",
+          "url": "https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction"
+        },
+        {
+          "label": "NewsCubby: four states sue",
+          "url": "https://www.newscubby.com/briefings/four-states-sue-ai-companies-ultrahazardous"
+        },
+        {
+          "label": "TokenPost",
+          "url": "https://www.tokenpost.com/news/regulation/77026"
+        },
+        {
+          "label": "The Optimist",
+          "url": "https://theoptimist.news/states-sue-openai-google-ai/"
+        },
+        {
+          "label": "CyberScoop, 16 December: a passing reference in its report on Gemini Titanium",
+          "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261216-universities-1",
+      "date": "2026-12-16",
+      "actor": "universities",
+      "kind": "research",
+      "mag": 3,
+      "title": "Inside Higher Ed's surveys: nine in ten faculty trust student work less because of AI",
+      "summary": "Inside Higher Ed's review of 2026, published on 16 December, gathers the AI findings of the surveys it ran during the year with Hanover Research and Generation Lab, all in the United States. Among faculty, nearly nine in ten said that AI had harmed their confidence that student work is authentic, 67% said that it had harmed trust between them and their students, and 65% said that it had made no difference to their ability to support students individually. Among students, 20% said that they do not use generative or agentic AI for coursework and 9% that AI had not changed how they approach university; a quarter had changed the way they write so as not to be wrongly flagged by an AI detector, 65% wanted AI used to help them learn and 60% wanted openness about how it is used. Among provosts, about seven in ten use AI in their own work at least weekly, 47% call preparing students for a workforce shaped by AI a central planning principle, and only 20% say that their campus has a coherent idea of what and how to teach with AI. Among chief technology officers, 49% call investment in generative AI a high or essential priority, up from 34% in 2025, and 29% say that the returns have met or exceeded expectations. Of presidents, 48% expect AI to be the largest influence on higher education by 2030. The article's own conclusion is that AI has shaken things up without yet transforming anything.",
+      "why": "These are the year's numbers in one place, and they describe a loss of trust more than a change in teaching. The figure to take to a department meeting is the quarter of students who write differently to avoid a false accusation: detection is changing the prose of honest students. The gap between provosts who use AI weekly and campuses with a plan for teaching it, seven in ten against two in ten, is worth comparing with your own institution.",
+      "confidence": "primary",
+      "verify": "About the first two thirds of the article was read word for word; the rest was seen only in an automatic summary, which reported nothing further on AI. Sample sizes and dates of the individual surveys are not given in the part read. The surveys are of US institutions. Follow the article's links to each survey before quoting a figure.",
+      "sources": [
+        {
+          "label": "Inside Higher Ed: 2026, the year of sustained disruption (read in part)",
+          "url": "https://www.insidehighered.com/news/workplace/staff-issues/2026/12/16/2026-year-sustained-disruption-higher-ed"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261114-universities-1",
+      "date": "2026-11-14",
+      "actor": "universities",
+      "kind": "research",
+      "mag": 3,
+      "title": "Trial at 19 universities: AI tools designed by instructors raised supervised exam scores",
+      "summary": "A preprint posted to arXiv on 14 November reports a pre-registered randomised trial of AI in university teaching: 7,200 students in 55 pairings of a class and an instructor, at 19 institutions in the United States, Hong Kong, mainland China and India, over three semesters from spring 2025 to spring 2026. The authors, about 45 of them, come from 20 institutions, among them Michigan, Northwestern, Cornell, Yale, Carnegie Mellon, the University of Hong Kong, Fudan and IIM Ahmedabad. Instructors designed their own tools for their own courses, mostly in applied science, technology and quantitative subjects: coaching agents, tutors, tools for finding one's way around a course and interactive simulations, 33 types in all. Classes were assigned at random to use the tool at once or one term later. Learning was measured with supervised, in-person examinations that the paper calls AI-proof. Scores rose by 0.32 of a standard deviation at the level of the student, with a 95% interval from 0.06 to 0.59, and by 0.26 at the level of the class. There was no significant effect on engagement or on students' satisfaction. The authors say that other disciplines are untested, that few classes ran their tool a second time, that the measures of engagement differed between sites and that the trial cannot tell which kind of tool worked.",
+      "why": "Much of the evidence on AI and learning comes from short experiments with a general chatbot. This trial is large, pre-registered and measured where AI could not help, and its lesson is specific: tools built by the teacher for the course, checked by an examination in the room. The interval is wide, from almost nothing to a large effect, so treat the average with care. The paper dates from November and was missed by earlier editions.",
+      "confidence": "primary",
+      "verify": "Only about the first fifth of the paper was read word for word; the rest, including the statements on funding and conflicts of interest, was seen in an automatic summary or not at all. That summary says that the tutors ran on a platform developed with a team at Google and that no competing interests are declared; neither point was verified. It is a preprint, with no sign of peer review on the page.",
+      "sources": [
+        {
+          "label": "arXiv 2611.19099: Instructor-designed AI improves learning in a randomized trial across 19 universities (read in part)",
+          "url": "https://arxiv.org/html/2611.19099v1"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261214-deepseek-1",
+      "date": "2026-12-14",
+      "actor": "deepseek",
+      "kind": "release",
+      "mag": 3,
+      "title": "DeepSeek updates its open Flash model with computer use as rivals' flagships stay closed",
+      "summary": "DeepSeek released an update of its Flash model, V4.1-Flash-1214, on 14 December. By a tracker's copy of its release notes the update is live in the web chat, the app and the API, the API name and the prices are unchanged, and it adds parallel tool calls and better computer use; the notes say that it was trained on both Nvidia and Huawei Ascend chips. Two secondary reports say that the weights are on Hugging Face under the MIT licence, that the model has 550 billion parameters and a context of one million tokens, and that its score on one test of work in a terminal rose from 39.2 to 61.1 since October; one adds that it can operate a desktop on macOS 14 or later and on Windows 11. No page read has news of V4.1 Pro. The update makes DeepSeek the exception to a pattern that Artificial Analysis described on 11 December, as reported: the flagships of five Chinese labs, MiniMax M4, Kimi K3.1 Pro, Qwen4-Max, Step 5 and GLM-5.4, all launched without weights, where a year earlier every leading lab published them on the first day. In some cases weights followed after ten days to three and a half weeks, MiniMax and Zhipu promise theirs after safety evaluations, and Qwen4-Max is proprietary. A newsletter summary adds that two proposals in the US Congress take aim at open models: a draft that would make the original developer of a very large open model liable for modified copies, and a House bill that would require identity checks for downloads and apply them automatically to models from China; it gives no bill numbers or sponsors and expects neither to pass. DeepSeek, Alibaba, Moonshot and Z.ai are also defendants in the four-state lawsuit reported in this edition.",
+      "why": "A free model with open weights that can operate a computer is the hardest kind to restrict: nobody can withdraw it and no account is needed to run it. For teaching, DeepSeek's free chat remains an alternative for students who cannot pay. For anyone who relies on open models in research, the trend is the news: the strongest Chinese models now tend to arrive closed, and US legislators have begun to look at downloads.",
+      "confidence": "reported",
+      "verify": "The tracker's copy of DeepSeek's release notes and three secondary pages were read in full. DeepSeek's own site and the Hugging Face page were not read, so the licence, size and context length are second-hand, and the limits of the free chat are not stated anywhere. The account of the US bills rests on one newsletter summary. Check the model page on Hugging Face.",
+      "sources": [
+        {
+          "label": "Releasebot: DeepSeek release notes",
+          "url": "https://releasebot.io/updates/deepseek"
+        },
+        {
+          "label": "AI Tools Recap, 15 December",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-december-15-2026"
+        },
+        {
+          "label": "LavX News: the update and the US bills",
+          "url": "https://news.lavx.hu/article/deepseek-v4-1-flash-1214-lands-amid-new-u-s-bills-targeting-open-models"
+        },
+        {
+          "label": "Vibe Leaderboard, 12 December: Chinese flagships launch closed",
+          "url": "https://www.vibeleaderboard.ai/articles/chinese-labs-closed-first-flagship-weights"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261216-universities-2",
+      "date": "2026-12-16",
+      "actor": "universities",
+      "kind": "watch",
+      "mag": 2,
+      "title": "AP: chatbots are emptying office hours; an MIT report is said to warn on campus life",
+      "summary": "An Associated Press report of 16 December, read in the Spanish version carried by El Nuevo Día of Puerto Rico, describes US universities worried less about cheating than about isolation: students use chatbots as tutors and study alone, and staff describe office hours emptying. Its one figure comes from Stanford, where 24% of first-year students surveyed last year said that they attend office hours regularly, down from almost half two years earlier; the survey's size and method are not given. The report cites an internal MIT report on the effect of AI on campus culture, which is said to warn that AI threatens the Institute's shared social fabric and to recommend more in-person residential activity, and it mentions research at MIT and Stanford on chatbots and loneliness without detail. The University of Chicago, Hofstra, the Milwaukee School of Engineering and Northeastern are also named, and some universities are restricting devices in class. The headline speaks of dependence on AI, but the article names no study of dependence.",
+      "why": "The usual debate is about integrity; this one is about whether students still come to talk. The Stanford figure is easy to test locally: count who came to your office hours this term and compare with two years ago. The MIT document is worth finding, since MIT is the university this briefing follows most closely, and it was not located in this run.",
+      "confidence": "reported",
+      "verify": "The article was read in full in a machine translation into Spanish that an editor had checked; the English original and the MIT report were not found. Look for the Associated Press text and for the report on MIT's own sites.",
+      "sources": [
+        {
+          "label": "El Nuevo Día (Associated Press), 16 December, in Spanish",
+          "url": "https://elnuevodia.com/noticias/estados-unidos/notas/preocupante-la-dependencia-de-inteligencia-artificial-entre-universitarios-esta-es-la-razon"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261216-anthropic-1",
+      "date": "2026-12-16",
+      "actor": "anthropic",
+      "kind": "policy",
+      "mag": 2,
+      "title": "EFF backs the cryptographers and asks OpenAI and Anthropic to lift research limits",
+      "summary": "The Electronic Frontier Foundation published a post on 16 December, written by Jacob Hoffman-Andrews, that calls on OpenAI and Anthropic 'to change course' on their limits on cryptographic research and says that it stands with the cryptographers whose open letter was reported in the last edition. It accepts that the companies are probably trying to protect the public by slowing the discovery of attacks, and that giving defenders time to upgrade before details are published can be sensible, but argues that the effect is to slow down the people best placed to keep everyone safe, because finding weaknesses is how systems are made stronger. It quotes a joint statement by the two companies that they are strengthening safeguards on their commercial and internal models against help with new attacks on widely used cryptography. The post does not say whether OpenAI has a written restriction, and does not mention the US government, universities or teaching. No reply by either company to the letter was found on any page read. A Bloomberg report of 16 December on researchers' objections could not be opened, and a figure of 298 signatories was seen only in the address of a page that could not be opened.",
+      "why": "The dispute reported in the last two editions has not moved: the restriction stands, the letter is unanswered as far as could be seen, and a second well-known organisation has taken the researchers' side. Teaching and explaining published cryptography remain allowed under Anthropic's policy; colleagues whose research is blocked now have two public documents to cite.",
+      "confidence": "primary",
+      "verify": "EFF's post was read in full. The companies' joint statements that it links were not read in this run, and the Bloomberg report refused automated reading. Anthropic is the maker of this briefing's editor.",
+      "sources": [
+        {
+          "label": "EFF: Cryptography research ban from OpenAI and Anthropic doesn't make us safer",
+          "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer"
+        },
+        {
+          "label": "Anthropic: joint statement on cryptography (not read)",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "Bloomberg, 16 December (not read)",
+          "url": "https://bloomberg.com/news/articles/2026-12-16/ai-labs-encryption-limits-rile-researchers-trying-to-secure-web"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261215-anthropic-1",
+      "date": "2026-12-15",
+      "actor": "anthropic",
+      "kind": "product",
+      "mag": 2,
+      "title": "Claude Science moves inside Claude; its separate app has closed for most plans",
+      "summary": "By a tracker's copy of Anthropic's release notes, Claude Science, the company's tools for scientific research, became part of Claude on the web and the desktop on 15 December, in beta, on paid plans and at no change in price. Pro, Max and Ultra users switch it on themselves; on Team and Enterprise plans an owner must enable it. The separate Claude Science app stopped on 16 December for Pro, Max, Ultra and Team accounts and stops on 8 January 2027 for Enterprise, and Anthropic provides a page for moving work across. The separate Claude Design site closed on 14 December, as announced; by the same notes, chats and comments do not move with it. Other changes of the week: spoken conversations with Claude Code on the web and the desktop, in beta on Pro, Max, Ultra and Team; a beta router that chooses the model and the effort for each new chat; the option of moving one's own chats into a private project, which cannot be undone; and a 'broadcast mode' in the desktop app that hides email addresses, keys and billing details on screen, which Anthropic says may not catch everything. None of the pages read gives a list of countries or says how spoken conversations count against usage limits.",
+      "why": "If a colleague used the separate Claude Science app, it no longer opens on personal and Team plans and the work has to be moved; on an Enterprise licence the date is 8 January. The broadcast mode is a small thing worth knowing before sharing a screen in class.",
+      "confidence": "reported",
+      "verify": "The tracker's page was read in part, about its first half word for word, and one independent blog post in full; Anthropic's own pages were not read. Anthropic is the maker of this briefing's editor. Check Anthropic's release notes and the Claude Science page.",
+      "sources": [
+        {
+          "label": "Releasebot: Anthropic release notes (read in part)",
+          "url": "https://releasebot.io/updates/anthropic"
+        },
+        {
+          "label": "CellCog: voice calls in Claude Code and broadcast mode",
+          "url": "https://cellcog.ai/blog/claude-code-voice-calls-broadcast-mode/"
+        },
+        {
+          "label": "Anthropic: Claude Science, easier to use and share (not read)",
+          "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261215-openai-2",
+      "date": "2026-12-15",
+      "actor": "openai",
+      "kind": "research",
+      "mag": 2,
+      "title": "Seen only in a digest: an OpenAI manuscript claims a proof of Beal's conjecture",
+      "summary": "A daily digest dated 16 December reports that a manuscript from OpenAI claims a proof of Beal's conjecture, a problem in number theory that generalises Fermat's last theorem and carries a prize of one million dollars. By the digest, Andrew Sutherland of MIT, whose verification page for the Poincaré claims was reported in the edition of 10 December, says that the formal checks of the machine-readable proof passed; review by mathematicians and eligibility for the prize are separate matters. Neither the manuscript nor Sutherland's page was read in this run, and no second report was found.",
+      "why": "It would be the third claimed machine-checked result on a famous open problem in a month, after the Riemann hypothesis and the Poincaré disproofs. As with those, a proof that compiles is not yet a proof that mathematicians understand and accept. For colleagues in mathematics it is a claim to look up, not yet one to teach.",
+      "confidence": "headline",
+      "verify": "Only the digest's short entry was read. Look at Sutherland's page at MIT and at the manuscript, both linked below and not read, before repeating the claim.",
+      "sources": [
+        {
+          "label": "The Neuron, digest of 16 December",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026"
+        },
+        {
+          "label": "Andrew Sutherland, MIT: verification page (not read)",
+          "url": "https://math.mit.edu/~drew/beal/"
+        }
+      ],
+      "edition": "2026-12-17",
+      "baseline": false
+    },
+    {
+      "id": "261211-anthropic-2",
+      "date": "2026-12-11",
+      "actor": "anthropic",
+      "kind": "policy",
+      "mag": 1,
+      "title": "Unconfirmed: Anthropic is said to have refused MPs' second request for the METR report",
+      "summary": "Crypto Briefing reported on 15 December that Anthropic has declined a second request from the House of Commons committee chaired by Liam Byrne for the unredacted report by the evaluator METR. By this account the committee, after the refusal of 4 December reported in the edition of 7 December, asked to see the document in confidence and with a later deadline, and Anthropic had declined that as well by 11 December, now citing risks to AI safety where it had earlier cited commercial sensitivity. Byrne is said to have criticised the company for putting competition ahead of public safety and transparency. The article's only cited source is a post on X by a commentator; it links no letter from either side and names no next step.",
+      "why": "Earlier editions noted that no reply had been reported; this is the first report of one, and it is weak. If it is right, a parliament has twice been refused the evidence behind a safety claim, which bears on how much weight any lab's published risk reports can carry. Wait for the committee's own page before repeating it.",
+      "confidence": "headline",
+      "verify": "One article was read in full; it rests on a single social media post and no letter was seen. The date given is the committee's deadline, not a confirmed date of reply. Check the committee's page on the UK Parliament site. Anthropic is the maker of this briefing's editor.",
+      "sources": [
+        {
+          "label": "Crypto Briefing, 15 December",
+          "url": "https://cryptobriefing.com/anthropic-rejects-uk-unredacted-metr-report/"
+        }
+      ],
+      "edition": "2026-12-17",
       "baseline": false
     }
   ]
